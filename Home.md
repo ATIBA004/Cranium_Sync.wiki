@@ -1,5 +1,4 @@
 ### Description
-I am going to build a system to aid proprietary traders make or take the market and minimize risk. This project will follow 6 distinct phases.
 
 This project is an end-to-end machine learning–driven **Quantitative Trading System** designed to transform raw financial market data into actionable trading decisions. The system follows a structured pipeline: **Data Ingestion, Feature Engineering, Predictive Modeling, Strategy Formulation, and Performance Evaluation**. Rather than focusing purely on prediction accuracy, the core objective is to generate consistent, risk-adjusted returns, aligning the model outputs with real trading outcomes.
 
